@@ -115,7 +115,38 @@ The same workflow pattern is used in each round folder:
    |-- f1_2024_saudi_arabian_gp_qualifying_cleaned_laps.csv
    |-- f1_2025_saudi_arabian_gp_cleaned_laps.csv
    |-- f1_2025_saudi_arabian_gp_qualifying_cleaned_laps.csv
-```
+|-- Round_6_Miami_GP_2025/
+|   |-- f1_2025_miami_gp_cache/
+|   |-- f1_2025_miami_gp_pre_clean_data/
+|   |-- F1_2025_Miami_GP_Qualifying_and_Race_Strategy.ipynb
+|   |-- miami_circuit.png
+|   |-- f1_2024_miami_gp_qualifying_cleaned_laps.csv
+|   |-- f1_2025_miami_gp_cleaned_laps.csv
+|   |-- f1_2025_miami_gp_qualifying_cleaned_laps.csv
+|-- Round_7_Emilia_Romagna_GP_2025/
+|   |-- f1_2025_emilia_romagna_gp_cache/
+|   |-- f1_2025_emilia_romagna_gp_pre_clean_data/
+|   |-- F1_2025_Emilia_Romagna_GP_Qualifying_and_Race_Strategy.ipynb
+|   |-- emilia_romagna_circuit.png
+|   |-- f1_2024_emilia_romagna_gp_qualifying_cleaned_laps.csv
+|   |-- f1_2025_emilia_romagna_gp_cleaned_laps.csv
+|   |-- f1_2025_emilia_romagna_gp_qualifying_cleaned_laps.csv
+|-- Round_8_Monaco_GP_2025/
+|   |-- f1_2025_monaco_gp_cache/
+|   |-- f1_2025_monaco_gp_pre_clean_data/
+|   |-- F1_2025_Monaco_GP_Qualifying_and_Race_Strategy.ipynb
+|   |-- monaco_circuit.png
+|   |-- f1_2024_monaco_gp_qualifying_cleaned_laps.csv
+|   |-- f1_2025_monaco_gp_cleaned_laps.csv
+|   |-- f1_2025_monaco_gp_qualifying_cleaned_laps.csv
+`-- Round_9_Spanish_GP_2025/
+    |-- f1_2025_spanish_gp_cache/
+    |-- f1_2025_spanish_gp_pre_clean_data/
+    |-- F1_2025_Spanish_GP_Qualifying_and_Race_Strategy.ipynb
+    |-- spanish_circuit.png
+    |-- f1_2024_spanish_gp_qualifying_cleaned_laps.csv
+    |-- f1_2025_spanish_gp_cleaned_laps.csv
+    |-- f1_2025_spanish_gp_qualifying_cleaned_laps.csv
 
 ## Requirements
 
